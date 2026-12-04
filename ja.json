@@ -433,7 +433,6 @@
     "New accounts cannot post links during their first 24 hours.": "登録後24時間以内のアカウントでは、リンクを投稿できません。",
     "New accounts cannot start discussions during their first 24 hours.": "登録後24時間以内のアカウントでは、ディスカッションを作成できません。",
     "New Channel Layout": "新しいチャンネルレイアウト",
-    "New Channels tab—improved search and channel order options!": "チャンネルタブが新しくなりました。検索とチャンネルの並べ替えも改善！",
     "New E-mail:": "新しいメールアドレス：",
     "New Features": "新機能",
     "New Password": "新しいパスワード",
@@ -1178,5 +1177,7 @@
     "Clicks": "クリック数",
     "{link}Sign in{/link} to rate": "評価するには{link}ログイン{/link}",
     "Subscribe to {user}'s videos": "{user} のチャンネルを登録",
-    "Invalid channel video filters.": "チャンネル動画の絞り込み条件が無効です。"
+    "Invalid channel video filters.": "チャンネル動画の絞り込み条件が無効です。",
+    "New Languages": "新しい言語",
+    "Bulgarian, Russian and Ukrainian are now available. Choose your language using the flag menu.": "ブルガリア語、ロシア語、ウクライナ語が使えるようになりました。国旗のメニューから言語を選べます。"
 }

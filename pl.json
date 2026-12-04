@@ -430,7 +430,6 @@
     "New accounts cannot post links during their first 24 hours.": "Nowe konta nie mogą publikować linków przez pierwsze 24 godziny.",
     "New accounts cannot start discussions during their first 24 hours.": "Nowe konta nie mogą zakładać dyskusji przez pierwsze 24 godziny.",
     "New Channel Layout": "Nowy wygląd kanału",
-    "New Channels tab—improved search and channel order options!": "Nowa zakładka Kanały: lepsze wyszukiwanie i sortowanie!",
     "New E-mail:": "Nowy e-mail:",
     "New Features": "Nowości",
     "New Password": "Nowe hasło",
@@ -1222,5 +1221,7 @@
     "Clicks": "Kliknięcia",
     "{link}Sign in{/link} to rate": "{link}Zaloguj się{/link}, aby ocenić",
     "Subscribe to {user}'s videos": "Subskrybuj filmy użytkownika {user}",
-    "Invalid channel video filters.": "Nieprawidłowe kryteria wyszukiwania filmów na kanale."
+    "Invalid channel video filters.": "Nieprawidłowe kryteria wyszukiwania filmów na kanale.",
+    "New Languages": "Nowe języki",
+    "Bulgarian, Russian and Ukrainian are now available. Choose your language using the flag menu.": "Dodaliśmy bułgarski, rosyjski i ukraiński. Wybierz język w menu z flagami."
 }

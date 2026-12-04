@@ -433,7 +433,6 @@
     "New accounts cannot post links during their first 24 hours.": "新账号在注册后的前 24 小时内不能发布链接。",
     "New accounts cannot start discussions during their first 24 hours.": "新账号在注册后的前 24 小时内不能创建讨论。",
     "New Channel Layout": "新版频道布局",
-    "New Channels tab—improved search and channel order options!": "全新“频道”标签页，改进了搜索和频道排序选项！",
     "New E-mail:": "新电子邮箱：",
     "New Features": "新功能",
     "New Password": "新密码",
@@ -1178,5 +1177,7 @@
     "Clicks": "点击次数",
     "{link}Sign in{/link} to rate": "{link}登录{/link}后评分",
     "Subscribe to {user}'s videos": "订阅 {user} 的视频",
-    "Invalid channel video filters.": "频道视频筛选条件无效。"
+    "Invalid channel video filters.": "频道视频筛选条件无效。",
+    "New Languages": "新增语言",
+    "Bulgarian, Russian and Ukrainian are now available. Choose your language using the flag menu.": "现已支持保加利亚语、俄语和乌克兰语。请在国旗菜单中选择语言。"
 }

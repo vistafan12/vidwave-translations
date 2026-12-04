@@ -466,7 +466,6 @@
     "New accounts cannot post links during their first 24 hours.": "Новите профили не могат да публикуват връзки през първите 24 часа.",
     "New accounts cannot start discussions during their first 24 hours.": "Новите профили не могат да започват дискусии през първите 24 часа.",
     "New Channel Layout": "Нов облик на канала",
-    "New Channels tab—improved search and channel order options!": "Нов раздел Канали — подобрено търсене и опции за подреждане!",
     "New E-mail:": "Нов имейл:",
     "New Features": "Нови функции",
     "New Password": "Нова парола",
@@ -559,7 +558,7 @@
     "Playlist information updated.": "Информацията за плейлиста е обновена.",
     "Playlist not found.": "Плейлистът не е намерен.",
     "Playlist order needs maintainer review.": "Подредбата на плейлиста изисква преглед от администратор.",
-    "Playlist position limit reached.": "Достигнат е лимитът за брой клипове в плейлиста.",
+    "Playlist position limit reached.": "Достигнат е лимитът за позициите в плейлиста.",
     "Playlist updated.": "Плейлистът е обновен.",
     "Playlist:": "Плейлист:",
     "Playlists": "Плейлисти",
@@ -1199,5 +1198,8 @@
     "{n} year ago|{n} years ago": [
         "преди {n} година",
         "преди {n} години"
-    ]
+    ],
+    "{link}Sign in{/link} to rate": "{link}Влезте{/link}, за да оцените",
+    "New Languages": "Нови езици",
+    "Bulgarian, Russian and Ukrainian are now available. Choose your language using the flag menu.": "Вече са налични български, руски и украински. Изберете език от менюто с флаговете."
 }
