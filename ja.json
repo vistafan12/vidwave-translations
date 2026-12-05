@@ -447,7 +447,6 @@
     "No comments were found...": "コメントが見つかりません…",
     "No comments yet. Be the first to comment!": "まだコメントがありません。最初のコメントを投稿しましょう！",
     "No comments yet. Be the first!": "まだコメントがありません。最初に投稿しましょう！",
-    "No comments yet. When someone comments on your videos or channel, you will see it here.": "まだコメントがありません。動画やチャンネルにコメントが付くと、ここに表示されます。",
     "No copyrighted or obscene material.": "著作権を侵害するものや、わいせつなものは禁止です。",
     "No Description...": "説明はありません…",
     "No favorites were found...": "お気に入りが見つかりません…",
@@ -1012,7 +1011,6 @@
     "Your channel background has been removed.": "チャンネルの背景を削除しました。",
     "Your channel background has been updated!": "チャンネルの背景を更新しました！",
     "Your comment has been posted!": "コメントを投稿しました！",
-    "Your comment was saved, but the comment count could not be updated.": "コメントは保存されましたが、コメント数を更新できませんでした。",
     "Your current password is incorrect.": "現在のパスワードが違います。",
     "Your Digital Video Repository": "あなたのデジタル動画ライブラリー",
     "Your form expired. Please try again.": "フォームの有効期限が切れました。もう一度お試しください。",
@@ -1044,9 +1042,6 @@
     "{used} of {limit} used": "{limit}中{used}使用済み",
     "{user}'s Friends": "{user}の友だち",
     "{user}'s {list}": "{user}の{list}",
-    "New comments on your videos and your channel from the last {n} day.|New comments on your videos and your channel from the last {n} days.": [
-        "過去{n}日間に、あなたの動画やチャンネルに投稿された新しいコメント。"
-    ],
     "See {n} video|See all {n} videos": [
         "全{n}本の動画を見る"
     ],
@@ -1179,5 +1174,41 @@
     "Subscribe to {user}'s videos": "{user} のチャンネルを登録",
     "Invalid channel video filters.": "チャンネル動画の絞り込み条件が無効です。",
     "New Languages": "新しい言語",
-    "Bulgarian, Russian and Ukrainian are now available. Choose your language using the flag menu.": "ブルガリア語、ロシア語、ウクライナ語が使えるようになりました。国旗のメニューから言語を選べます。"
+    "Bulgarian, Russian and Ukrainian are now available. Choose your language using the flag menu.": "ブルガリア語、ロシア語、ウクライナ語が使えるようになりました。国旗のメニューから言語を選べます。",
+    "Reply": "返信",
+    "mentioned you in {link}a comment{/link}": "が{link}コメント{/link}であなたに言及しました",
+    "No comments or mentions yet.": "コメントやメンションはまだありません。",
+    "Comments and mentions from the last {n} day.|Comments and mentions from the last {n} days.": [
+        "過去{n}日間のコメントとメンション。"
+    ],
+    "Choose one of three automatically generated thumbnails.": "自動生成された3枚のサムネイルから1枚を選んでください。",
+    "Generate the three thumbnails first.": "先に3枚のサムネイルを生成してください。",
+    "Generate Thumbnails": "サムネイルを生成",
+    "Invalid thumbnail selection.": "サムネイルの選択が無効です。",
+    "Please wait a minute before generating more thumbnails.": "次のサムネイルを生成するまで1分お待ちください。",
+    "Save Thumbnail": "サムネイルを保存",
+    "This video is not ready yet.": "この動画はまだ準備ができていません。",
+    "Thumbnail {n}": "サムネイル {n}",
+    "Unable to update thumbnails. Please try again later.": "サムネイルを更新できませんでした。しばらくしてからもう一度お試しください。",
+    "Video Still": "動画のサムネイル",
+    "A little transparency about the tools behind your classic video-sharing experience.": "昔ながらの動画共有サイトを支えるツールについて、少しお話しします。",
+    "About Vivi": "Viviについて",
+    "AI-assisted": "AIの支援あり",
+    "Approximate code split, based on our current project estimate.": "現在のプロジェクトに対する私たちの見積もりに基づく、おおよそのコードの割合です。",
+    "Approximately {human} percent human-written code and {ai} percent AI-assisted code.": "人が書いたコードが約{human}パーセント、AIの支援で作成したコードが約{ai}パーセントです。",
+    "Back to VidWave": "VidWaveに戻る",
+    "Built by people. Assisted by AI.": "作るのは人。AIはそのお手伝い。",
+    "How Much AI Is in VidWave?": "VidWaveにはどれくらいAIが使われているの？",
+    "Human-written": "人が書いたコード",
+    "Our goal is to preserve the classic YouTube experience while making the code safer and easier to maintain.": "私たちの目標は、昔ながらのYouTubeの体験を守りながら、コードの安全性と保守性を高めることです。",
+    "People come first": "人を第一に",
+    "Read: A Note About AI Usage in VidWave's Development": "詳しく読む：VidWaveの開発におけるAIの利用について",
+    "The percentage above describes an approximate code split. Human review and responsibility apply to the whole project.": "上の割合は、コードの内訳を大まかに示したものです。プロジェクト全体を人が確認し、責任を持っています。",
+    "VidWave is a project we work on in our spare time. AI helps us investigate a large legacy codebase, explore security fixes, draft translations and documentation, and work through specific development tasks. It saves time that we can put back into the site and its community.": "VidWaveは、私たちが余暇に開発しているプロジェクトです。AIは、膨大な既存コードの調査、セキュリティ改善の検討、翻訳や文書の下書き、個別の開発作業を手伝ってくれます。節約できた時間は、サイトやコミュニティのために使えます。",
+    "VidWave is made for people, by people. Our community, contributors and developers shape its direction. Human judgement decides what belongs here, how it should work and what gets released. We take responsibility for the changes we accept.": "VidWaveは、人が人のために作っているサイトです。コミュニティ、貢献者、開発者が、その方向性を形作っています。何を取り入れ、どう動かし、何を公開するかは人が判断します。採用した変更については、私たちが責任を負います。",
+    "Vivi was created using AI because we currently do not have the budget to pay an artist. We hope to change that soon and commission an artist as our budget allows.": "Viviは、今の私たちにはイラストレーターに依頼する予算がないため、AIを使って制作しました。近いうちに状況が変わり、予算が整い次第、イラストレーターに依頼できることを願っています。",
+    "Want the full explanation?": "もっと詳しく知りたいですか？",
+    "We read AI-generated code before accepting it, check how it fits the existing project and test the affected behavior. We correct mistakes and rewrite AI-generated code ourselves when necessary. Suggestions that are unclear, fragile or unsuitable can be discarded entirely.": "AIが生成したコードは、採用する前に読み、既存のプロジェクトに合っているかを確認し、影響を受ける動作をテストします。間違いを修正し、必要なら自分たちで書き直します。分かりにくい、不安定、または不適切な提案は、すべて不採用にすることもあります。",
+    "We review, test and rewrite": "確認し、テストし、書き直します",
+    "Why we use AI": "AIを使う理由"
 }

@@ -447,7 +447,6 @@
     "No comments were found...": "未找到任何评论……",
     "No comments yet. Be the first to comment!": "暂时没有评论，来发表第一条评论吧！",
     "No comments yet. Be the first!": "暂时没有评论，来抢沙发吧！",
-    "No comments yet. When someone comments on your videos or channel, you will see it here.": "暂时没有评论。当有人评论您的视频或频道时，您会在此看到通知。",
     "No copyrighted or obscene material.": "请勿上传侵权或淫秽内容。",
     "No Description...": "暂无简介……",
     "No favorites were found...": "未找到收藏的视频……",
@@ -1012,7 +1011,6 @@
     "Your channel background has been removed.": "您的频道背景已移除。",
     "Your channel background has been updated!": "您的频道背景已更新！",
     "Your comment has been posted!": "您的评论已发布！",
-    "Your comment was saved, but the comment count could not be updated.": "您的评论已保存，但评论数量未能更新。",
     "Your current password is incorrect.": "您输入的当前密码不正确。",
     "Your Digital Video Repository": "您的数字视频库",
     "Your form expired. Please try again.": "表单已过期，请重试。",
@@ -1044,9 +1042,6 @@
     "{used} of {limit} used": "已用 {used}，共 {limit}",
     "{user}'s Friends": "{user} 的好友",
     "{user}'s {list}": "{user} 的{list}",
-    "New comments on your videos and your channel from the last {n} day.|New comments on your videos and your channel from the last {n} days.": [
-        "过去 {n} 天内，您的视频和频道收到的新评论。"
-    ],
     "See {n} video|See all {n} videos": [
         "查看全部 {n} 个视频"
     ],
@@ -1179,5 +1174,41 @@
     "Subscribe to {user}'s videos": "订阅 {user} 的视频",
     "Invalid channel video filters.": "频道视频筛选条件无效。",
     "New Languages": "新增语言",
-    "Bulgarian, Russian and Ukrainian are now available. Choose your language using the flag menu.": "现已支持保加利亚语、俄语和乌克兰语。请在国旗菜单中选择语言。"
+    "Bulgarian, Russian and Ukrainian are now available. Choose your language using the flag menu.": "现已支持保加利亚语、俄语和乌克兰语。请在国旗菜单中选择语言。",
+    "Reply": "回复",
+    "mentioned you in {link}a comment{/link}": "在{link}评论{/link}中提到了你",
+    "No comments or mentions yet.": "还没有评论或提及。",
+    "Comments and mentions from the last {n} day.|Comments and mentions from the last {n} days.": [
+        "最近 {n} 天的评论和提及。"
+    ],
+    "Choose one of three automatically generated thumbnails.": "请从自动生成的三张缩略图中选择一张。",
+    "Generate the three thumbnails first.": "请先生成三张缩略图。",
+    "Generate Thumbnails": "生成缩略图",
+    "Invalid thumbnail selection.": "所选缩略图无效。",
+    "Please wait a minute before generating more thumbnails.": "请等待一分钟后再生成更多缩略图。",
+    "Save Thumbnail": "保存缩略图",
+    "This video is not ready yet.": "此视频尚未准备就绪。",
+    "Thumbnail {n}": "缩略图 {n}",
+    "Unable to update thumbnails. Please try again later.": "无法更新缩略图。请稍后重试。",
+    "Video Still": "视频画面",
+    "A little transparency about the tools behind your classic video-sharing experience.": "向你介绍支撑这个经典视频分享网站的工具，让开发过程更加透明。",
+    "About Vivi": "关于Vivi",
+    "AI-assisted": "AI辅助",
+    "Approximate code split, based on our current project estimate.": "根据我们目前对项目的估计得出的代码占比。",
+    "Approximately {human} percent human-written code and {ai} percent AI-assisted code.": "约{human}%的代码由人编写，约{ai}%的代码在AI辅助下完成。",
+    "Back to VidWave": "返回VidWave",
+    "Built by people. Assisted by AI.": "由人打造，AI辅助。",
+    "How Much AI Is in VidWave?": "VidWave用了多少AI？",
+    "Human-written": "人工编写",
+    "Our goal is to preserve the classic YouTube experience while making the code safer and easier to maintain.": "我们的目标是在保留经典YouTube体验的同时，让代码更安全、更易于维护。",
+    "People come first": "人始终是第一位",
+    "Read: A Note About AI Usage in VidWave's Development": "阅读：关于VidWave开发中使用AI的说明",
+    "The percentage above describes an approximate code split. Human review and responsibility apply to the whole project.": "上方百分比只是代码构成的粗略估计。整个项目都由人来审核并承担责任。",
+    "VidWave is a project we work on in our spare time. AI helps us investigate a large legacy codebase, explore security fixes, draft translations and documentation, and work through specific development tasks. It saves time that we can put back into the site and its community.": "VidWave是我们利用业余时间开发的项目。AI帮助我们分析庞大的旧代码库、研究安全改进方案、起草翻译和文档，以及处理具体的开发任务。节省下来的时间可以投入网站和社区。",
+    "VidWave is made for people, by people. Our community, contributors and developers shape its direction. Human judgement decides what belongs here, how it should work and what gets released. We take responsibility for the changes we accept.": "VidWave由人打造，为人服务。社区、贡献者和开发者共同决定它的发展方向。该加入什么、功能应如何运作、哪些改动可以发布，都由人来判断。我们对采纳的改动负责。",
+    "Vivi was created using AI because we currently do not have the budget to pay an artist. We hope to change that soon and commission an artist as our budget allows.": "Vivi是用AI创作的，因为我们目前没有预算支付画师费用。希望这种情况很快能改变，等预算允许时，我们会委托画师进行创作。",
+    "Want the full explanation?": "想了解完整说明吗？",
+    "We read AI-generated code before accepting it, check how it fits the existing project and test the affected behavior. We correct mistakes and rewrite AI-generated code ourselves when necessary. Suggestions that are unclear, fragile or unsuitable can be discarded entirely.": "在采纳AI生成的代码之前，我们会阅读代码，检查它是否适合现有项目，并测试受影响的功能。我们会修正错误，必要时亲自重写。对于不清晰、不可靠或不合适的建议，我们也可能全部舍弃。",
+    "We review, test and rewrite": "我们审核、测试，也会重写",
+    "Why we use AI": "为什么使用AI"
 }

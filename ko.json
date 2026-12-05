@@ -447,7 +447,6 @@
     "No comments were found...": "댓글이 없습니다...",
     "No comments yet. Be the first to comment!": "아직 댓글이 없습니다. 첫 댓글을 남겨 보세요!",
     "No comments yet. Be the first!": "아직 댓글이 없습니다. 첫 댓글을 남겨 보세요!",
-    "No comments yet. When someone comments on your videos or channel, you will see it here.": "아직 댓글이 없습니다. 내 동영상이나 채널에 댓글이 달리면 여기에 표시됩니다.",
     "No copyrighted or obscene material.": "저작권 침해 또는 음란 콘텐츠는 금지됩니다.",
     "No Description...": "설명이 없습니다...",
     "No favorites were found...": "즐겨찾기가 없습니다...",
@@ -1012,7 +1011,6 @@
     "Your channel background has been removed.": "채널 배경을 삭제했습니다.",
     "Your channel background has been updated!": "채널 배경을 업데이트했습니다!",
     "Your comment has been posted!": "댓글을 게시했습니다!",
-    "Your comment was saved, but the comment count could not be updated.": "댓글은 저장했지만 댓글 수를 업데이트할 수 없습니다.",
     "Your current password is incorrect.": "현재 비밀번호가 올바르지 않습니다.",
     "Your Digital Video Repository": "나만의 디지털 동영상 보관소",
     "Your form expired. Please try again.": "양식이 만료되었습니다. 다시 시도해 주세요.",
@@ -1044,9 +1042,6 @@
     "{used} of {limit} used": "{limit} 중 {used} 사용",
     "{user}'s Friends": "{user}님의 친구",
     "{user}'s {list}": "{user}님의 {list}",
-    "New comments on your videos and your channel from the last {n} day.|New comments on your videos and your channel from the last {n} days.": [
-        "최근 {n}일 동안 내 동영상과 채널에 달린 새 댓글입니다."
-    ],
     "See {n} video|See all {n} videos": [
         "동영상 {n}개 모두 보기"
     ],
@@ -1179,5 +1174,41 @@
     "Subscribe to {user}'s videos": "{user}님의 동영상 구독",
     "Invalid channel video filters.": "채널 동영상 필터가 올바르지 않습니다.",
     "New Languages": "새로운 언어",
-    "Bulgarian, Russian and Ukrainian are now available. Choose your language using the flag menu.": "이제 불가리아어, 러시아어, 우크라이나어를 지원합니다. 국기 메뉴에서 언어를 선택하세요."
+    "Bulgarian, Russian and Ukrainian are now available. Choose your language using the flag menu.": "이제 불가리아어, 러시아어, 우크라이나어를 지원합니다. 국기 메뉴에서 언어를 선택하세요.",
+    "Reply": "답글",
+    "mentioned you in {link}a comment{/link}": "님이 {link}댓글{/link}에서 회원님을 언급했습니다.",
+    "No comments or mentions yet.": "아직 댓글이나 언급이 없습니다.",
+    "Comments and mentions from the last {n} day.|Comments and mentions from the last {n} days.": [
+        "최근 {n}일 동안의 댓글과 언급입니다."
+    ],
+    "Choose one of three automatically generated thumbnails.": "자동으로 생성된 썸네일 3개 중 하나를 선택하세요.",
+    "Generate the three thumbnails first.": "먼저 썸네일 3개를 생성하세요.",
+    "Generate Thumbnails": "썸네일 생성",
+    "Invalid thumbnail selection.": "올바르지 않은 썸네일 선택입니다.",
+    "Please wait a minute before generating more thumbnails.": "다른 썸네일을 생성하려면 1분 후에 다시 시도하세요.",
+    "Save Thumbnail": "썸네일 저장",
+    "This video is not ready yet.": "이 동영상은 아직 준비되지 않았습니다.",
+    "Thumbnail {n}": "썸네일 {n}",
+    "Unable to update thumbnails. Please try again later.": "썸네일을 업데이트할 수 없습니다. 나중에 다시 시도하세요.",
+    "Video Still": "동영상 썸네일",
+    "A little transparency about the tools behind your classic video-sharing experience.": "여러분이 즐기는 클래식한 동영상 공유 서비스를 어떤 도구로 만드는지 소개합니다.",
+    "About Vivi": "Vivi 소개",
+    "AI-assisted": "AI의 도움",
+    "Approximate code split, based on our current project estimate.": "현재 프로젝트에 대한 저희의 추정에 따른 대략적인 코드 비율입니다.",
+    "Approximately {human} percent human-written code and {ai} percent AI-assisted code.": "사람이 작성한 코드는 약 {human}퍼센트이며, AI의 도움으로 작성한 코드는 약 {ai}퍼센트입니다.",
+    "Back to VidWave": "VidWave로 돌아가기",
+    "Built by people. Assisted by AI.": "사람이 만들고, AI는 돕습니다.",
+    "How Much AI Is in VidWave?": "VidWave에는 AI가 얼마나 사용되나요?",
+    "Human-written": "사람이 작성",
+    "Our goal is to preserve the classic YouTube experience while making the code safer and easier to maintain.": "저희의 목표는 클래식한 YouTube의 경험을 지키면서 코드를 더 안전하고 유지보수하기 쉽게 만드는 것입니다.",
+    "People come first": "사람이 우선입니다",
+    "Read: A Note About AI Usage in VidWave's Development": "더 읽기: VidWave 개발에서의 AI 사용에 관하여",
+    "The percentage above describes an approximate code split. Human review and responsibility apply to the whole project.": "위의 비율은 코드의 대략적인 구성을 나타냅니다. 프로젝트 전체를 사람이 검토하고 책임집니다.",
+    "VidWave is a project we work on in our spare time. AI helps us investigate a large legacy codebase, explore security fixes, draft translations and documentation, and work through specific development tasks. It saves time that we can put back into the site and its community.": "VidWave는 저희가 여가 시간에 개발하는 프로젝트입니다. AI는 방대한 기존 코드를 분석하고, 보안 개선 방안을 검토하고, 번역과 문서의 초안을 작성하고, 구체적인 개발 과제를 해결하는 데 도움을 줍니다. 이렇게 절약한 시간은 사이트와 커뮤니티를 위해 쓸 수 있습니다.",
+    "VidWave is made for people, by people. Our community, contributors and developers shape its direction. Human judgement decides what belongs here, how it should work and what gets released. We take responsibility for the changes we accept.": "VidWave는 사람이 사람을 위해 만드는 사이트입니다. 커뮤니티와 기여자, 개발자들이 함께 방향을 정합니다. 무엇을 도입할지, 어떻게 작동해야 할지, 무엇을 공개할지는 사람이 판단합니다. 저희가 받아들인 변경 사항에는 저희가 책임을 집니다.",
+    "Vivi was created using AI because we currently do not have the budget to pay an artist. We hope to change that soon and commission an artist as our budget allows.": "Vivi는 현재 작가에게 의뢰할 예산이 없어 AI를 사용해 제작했습니다. 조만간 상황이 나아져 예산이 허락하는 대로 작가에게 의뢰할 수 있기를 바랍니다.",
+    "Want the full explanation?": "자세한 설명이 궁금하신가요?",
+    "We read AI-generated code before accepting it, check how it fits the existing project and test the affected behavior. We correct mistakes and rewrite AI-generated code ourselves when necessary. Suggestions that are unclear, fragile or unsuitable can be discarded entirely.": "저희는 AI가 생성한 코드를 받아들이기 전에 읽어 보고, 기존 프로젝트에 맞는지 확인하며, 영향을 받는 기능을 테스트합니다. 오류를 수정하고 필요하면 직접 다시 작성합니다. 불명확하거나 불안정하거나 적합하지 않은 제안은 통째로 거절할 수도 있습니다.",
+    "We review, test and rewrite": "검토하고, 테스트하고, 다시 작성합니다",
+    "Why we use AI": "AI를 사용하는 이유"
 }
