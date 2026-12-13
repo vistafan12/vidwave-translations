@@ -1289,7 +1289,7 @@
     "Signing in, confirming your email address and recovering access to your account.": "Inicio de sesión, confirmación del correo electrónico y recuperación del acceso a tu cuenta.",
     "Watching, sharing, captions, thumbnails and video visibility.": "Reproducción, uso compartido, subtítulos, miniaturas y visibilidad de los vídeos.",
     "Support {site}": "Apoya a {site}",
-    "Support on Ko-fi": "Apoyar en Ko-fi",
+    "Support us on Ko-fi": "Apóyanos en Ko-fi",
     "Help keep the videos rolling": "Ayúdanos a seguir compartiendo vídeos",
     "Your support helps with hosting, video storage and the continued development of {site}.": "Tu apoyo ayuda a cubrir el alojamiento, el almacenamiento de vídeos y el desarrollo continuo de {site}.",
     "Support is optional. You can keep watching and sharing without making a donation.": "El apoyo es voluntario. Puedes seguir viendo y compartiendo vídeos sin hacer una donación.",
@@ -1310,5 +1310,8 @@
     "Coming soon: supporter perks, such as a place in a Hall of Fame. These perks are not available yet.": "Próximamente habrá reconocimientos para quienes apoyen el proyecto, como un lugar en un salón de la fama. Estas ventajas aún no están disponibles.",
     "There are no videos in this category.": "No hay vídeos en esta categoría.",
     "Credits": "Créditos",
-    "Licenses": "Licencias"
+    "Licenses": "Licencias",
+    "There is no active contest at the moment.": "En este momento no hay ningún concurso activo.",
+    "Q: What do the labels below profile pictures mean?": "P: ¿Qué significan las etiquetas debajo de las fotos de perfil?",
+    "A: {member} is the standard account label. {director} appears automatically for at least {n} public videos and grants no extra permissions. {moderator} marks a moderation account; {staff} marks an administrator. Administrator and moderator labels take priority. Private and unlisted videos do not count toward this threshold.": "R: {member} es la etiqueta habitual de una cuenta. {director} aparece automáticamente a partir de {n} vídeos públicos y no otorga permisos adicionales. {moderator} identifica una cuenta de moderación; {staff}, una cuenta de administrador. Las etiquetas de administrador y moderador tienen prioridad. Los vídeos privados y no listados no cuentan para alcanzar este umbral."
 }
