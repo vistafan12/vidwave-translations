@@ -1973,5 +1973,8 @@
     "A: The video could not be sent yet. Check that the certificate from {cert} is installed, that VidWave Sign-In is up to date and that Wi-Fi is on. Then close Capture completely and open it again.": "A: 動画をまだ送信できていません。{cert}の証明書がインストールされているか、VidWave Sign-Inが最新か、Wi-Fiがオンかを確認してください。その後、Captureを完全に終了して開き直してください。",
     "YouTube Capture can record videos on an old jailbroken iPhone and upload them to {site}. A video can have up to 200 MB and 30 minutes.": "YouTube Captureを使うと、脱獄した古いiPhoneで動画を撮影して{site}にアップロードできます。動画は200 MB、30分までです。",
     "Install VidWave Sign-In from the Cydia repository {repo}.": "Cydiaのリポジトリ{repo}からVidWave Sign-Inをインストールします。",
-    "Open {cert} in Safari on the phone and install the certificate. Uploads are encrypted and do not work without it.": "携帯電話のSafariで{cert}を開き、証明書をインストールします。アップロードは暗号化されるため、証明書がないと動作しません。"
+    "Open {cert} in Safari on the phone and install the certificate. Uploads are encrypted and do not work without it.": "携帯電話のSafariで{cert}を開き、証明書をインストールします。アップロードは暗号化されるため、証明書がないと動作しません。",
+    "{site} for Android": "Android版{site}",
+    "{site} for Android is a community project by {author}, supported by {site}. It works on Android 2.1 and newer. It is still a demo, so some things may not work yet.": "Android版{site}は、{author}が制作し{site}が応援するコミュニティプロジェクトです。Android 2.1以降で動作します。まだデモ版のため、一部の機能が動作しないことがあります。",
+    "Download the newest version from the {link}releases page on GitHub{/link} and install it. The phone may ask you to allow apps from unknown sources.": "{link}GitHubのリリースページ{/link}から最新版をダウンロードしてインストールします。提供元不明のアプリの許可を求められることがあります。"
 }

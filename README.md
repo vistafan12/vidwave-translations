@@ -18,6 +18,7 @@ Submit translation changes to [vidwave-translations](https://github.com/vistafan
 | `bg.json` | Български |
 | `ru.json` | Русский |
 | `uk.json` | Українська |
+| `lt.json` | Lietuvių |
 
 ## Translating interface text
 
@@ -71,6 +72,7 @@ The application currently uses these integer rules:
 | English, German, Spanish, Bulgarian | Two forms: exactly `1`; all other counts |
 | Polish | Three forms: exactly `1`; counts ending in `2–4` except `12–14`; all remaining counts |
 | Russian, Ukrainian | Three forms: counts ending in `1` except `11`; counts ending in `2–4` except `12–14`; all remaining counts |
+| Lithuanian | Three forms: counts ending in `1` except `11`; counts ending in `2–9` except `12–19`; all remaining counts |
 | Korean, Japanese, Simplified Chinese | One form for all counts |
 
 For Polish, `21` uses the third form, while `22` uses the second and `112` uses the third. For Russian and Ukrainian, `21` uses the first form. Keep `{n}` in each form where it appears in the source.

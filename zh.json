@@ -1973,5 +1973,8 @@
     "A: The video could not be sent yet. Check that the certificate from {cert} is installed, that VidWave Sign-In is up to date and that Wi-Fi is on. Then close Capture completely and open it again.": "答：视频尚未成功发送。请检查是否已安装 {cert} 的证书、VidWave Sign-In 是否为最新版本以及 Wi-Fi 是否已打开。然后完全关闭 Capture 并重新打开。",
     "YouTube Capture can record videos on an old jailbroken iPhone and upload them to {site}. A video can have up to 200 MB and 30 minutes.": "YouTube Capture 可以在越狱的旧 iPhone 上录制视频并上传到 {site}。视频最大 200 MB，最长 30 分钟。",
     "Install VidWave Sign-In from the Cydia repository {repo}.": "从 Cydia 软件源 {repo} 安装 VidWave Sign-In。",
-    "Open {cert} in Safari on the phone and install the certificate. Uploads are encrypted and do not work without it.": "在手机的 Safari 中打开 {cert} 并安装证书。上传经过加密，没有证书将无法使用。"
+    "Open {cert} in Safari on the phone and install the certificate. Uploads are encrypted and do not work without it.": "在手机的 Safari 中打开 {cert} 并安装证书。上传经过加密，没有证书将无法使用。",
+    "{site} for Android": "{site} Android 版",
+    "{site} for Android is a community project by {author}, supported by {site}. It works on Android 2.1 and newer. It is still a demo, so some things may not work yet.": "{site} Android 版是由 {author} 制作、{site} 支持的社区项目，适用于 Android 2.1 及更高版本。目前仍是演示版，部分功能可能还无法使用。",
+    "Download the newest version from the {link}releases page on GitHub{/link} and install it. The phone may ask you to allow apps from unknown sources.": "从 {link}GitHub 发布页面{/link}下载最新版本并安装。手机可能会要求您允许安装未知来源的应用。"
 }
