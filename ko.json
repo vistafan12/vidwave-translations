@@ -665,7 +665,7 @@
     "Please enter a time like 0:01:05.5": "0:01:05.5 같은 형식으로 시간을 입력하세요",
     "Please enter a valid address on this site.": "이 사이트의 올바른 주소를 입력하세요.",
     "Please enter a valid date (YYYY-MM-DD, not in the future).": "올바른 날짜를 입력하세요(YYYY-MM-DD, 미래 날짜 불가).",
-    "Please enter a valid recipient and a message of 1-500 characters.": "올바른 수신자와 1~500자의 쪽지를 입력하세요.",
+    "Please enter a valid recipient and a message of 1-2000 characters.": "올바른 수신자와 1~2000자의 쪽지를 입력하세요.",
     "Please enter every colour as a 6-digit hex value such as #3399cc.": "모든 색상을 #3399cc와 같은 6자리 16진수로 입력하세요.",
     "Please enter the new password twice.": "새 비밀번호를 두 번 입력하세요.",
     "Please enter your account information below. All fields except the country are required.": "아래에 계정 정보를 입력하세요. 국가를 제외한 모든 항목은 필수입니다.",

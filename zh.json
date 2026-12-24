@@ -665,7 +665,7 @@
     "Please enter a time like 0:01:05.5": "请按 0:01:05.5 这样的格式输入时间",
     "Please enter a valid address on this site.": "请输入本站的有效地址。",
     "Please enter a valid date (YYYY-MM-DD, not in the future).": "请输入有效日期（YYYY-MM-DD，不能是未来日期）。",
-    "Please enter a valid recipient and a message of 1-500 characters.": "请输入有效的收件人，以及 1 至 500 个字符的消息。",
+    "Please enter a valid recipient and a message of 1-2000 characters.": "请输入有效的收件人，以及 1 至 2000 个字符的消息。",
     "Please enter every colour as a 6-digit hex value such as #3399cc.": "请使用六位十六进制值输入每一种颜色，例如 #3399cc。",
     "Please enter the new password twice.": "请将新密码输入两次。",
     "Please enter your account information below. All fields except the country are required.": "请在下方填写您的账户信息。除国家外，所有字段均为必填。",

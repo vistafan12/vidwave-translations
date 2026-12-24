@@ -662,7 +662,7 @@
     "Please enter a time like 0:01:05.5": "Wpisz czas w formacie 0:01:05.5",
     "Please enter a valid address on this site.": "Podaj prawidłowy adres w tym serwisie.",
     "Please enter a valid date (YYYY-MM-DD, not in the future).": "Podaj poprawną datę (RRRR-MM-DD, nie z przyszłości).",
-    "Please enter a valid recipient and a message of 1-500 characters.": "Podaj poprawnego odbiorcę i wiadomość od 1 do 500 znaków.",
+    "Please enter a valid recipient and a message of 1-2000 characters.": "Podaj poprawnego odbiorcę i wiadomość od 1 do 2000 znaków.",
     "Please enter every colour as a 6-digit hex value such as #3399cc.": "Podaj każdy kolor jako 6-cyfrową wartość szesnastkową, np. #3399cc.",
     "Please enter the new password twice.": "Wpisz nowe hasło dwa razy.",
     "Please enter your account information below. All fields except the country are required.": "Wpisz poniżej dane swojego konta. Wszystkie pola oprócz kraju są wymagane.",

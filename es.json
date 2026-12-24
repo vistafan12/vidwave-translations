@@ -662,7 +662,7 @@
     "Please enter a time like 0:01:05.5": "Introduce una hora como 0:01:05.5",
     "Please enter a valid address on this site.": "Introduce una dirección válida de este sitio.",
     "Please enter a valid date (YYYY-MM-DD, not in the future).": "Introduce una fecha válida (AAAA-MM-DD, no en el futuro).",
-    "Please enter a valid recipient and a message of 1-500 characters.": "Escribe un destinatario válido y un mensaje de 1 a 500 caracteres.",
+    "Please enter a valid recipient and a message of 1-2000 characters.": "Escribe un destinatario válido y un mensaje de 1 a 2000 caracteres.",
     "Please enter every colour as a 6-digit hex value such as #3399cc.": "Escribe cada color como un valor hexadecimal de 6 dígitos, por ejemplo #3399cc.",
     "Please enter the new password twice.": "Escribe la nueva contraseña dos veces.",
     "Please enter your account information below. All fields except the country are required.": "Introduce abajo los datos de tu cuenta. Todos los campos son obligatorios, excepto el país.",

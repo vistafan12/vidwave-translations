@@ -961,7 +961,7 @@
     "Please enter a time like 0:01:05.5": "Please enter a time like 0:01:05.5",
     "Please enter a valid address on this site.": "Please enter a valid address on this site.",
     "Please enter a valid date (YYYY-MM-DD, not in the future).": "Please enter a valid date (YYYY-MM-DD, not in the future).",
-    "Please enter a valid recipient and a message of 1-500 characters.": "Please enter a valid recipient and a message of 1-500 characters.",
+    "Please enter a valid recipient and a message of 1-2000 characters.": "Please enter a valid recipient and a message of 1-2000 characters.",
     "Please enter every colour as a 6-digit hex value such as #3399cc.": "Please enter every colour as a 6-digit hex value such as #3399cc.",
     "Please enter the new password twice.": "Please enter the new password twice.",
     "Please enter your account information below. All fields except the country are required.": "Please enter your account information below. All fields except the country are required.",

@@ -711,7 +711,7 @@
     "Please enter a time like 0:01:05.5": "Введите время в формате 0:01:05.5",
     "Please enter a valid address on this site.": "Введите правильный адрес на этом сайте.",
     "Please enter a valid date (YYYY-MM-DD, not in the future).": "Введите правильную дату (ГГГГ-ММ-ДД, не в будущем).",
-    "Please enter a valid recipient and a message of 1-500 characters.": "Укажите действительного получателя и сообщение длиной от 1 до 500 символов.",
+    "Please enter a valid recipient and a message of 1-2000 characters.": "Укажите действительного получателя и сообщение длиной от 1 до 2000 символов.",
     "Please enter every colour as a 6-digit hex value such as #3399cc.": "Введите каждый цвет в виде шестизначного шестнадцатеричного значения, например #3399cc.",
     "Please enter the new password twice.": "Введите новый пароль дважды.",
     "Please enter your account information below. All fields except the country are required.": "Введите данные аккаунта. Все поля, кроме страны, обязательны.",

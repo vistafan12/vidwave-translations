@@ -665,7 +665,7 @@
     "Please enter a time like 0:01:05.5": "0:01:05.5 のような形式で時間を入力してください",
     "Please enter a valid address on this site.": "このサイトの正しいアドレスを入力してください。",
     "Please enter a valid date (YYYY-MM-DD, not in the future).": "有効な日付を入力してください（YYYY-MM-DD、未来の日付は不可）。",
-    "Please enter a valid recipient and a message of 1-500 characters.": "有効な宛先と、1～500文字のメッセージを入力してください。",
+    "Please enter a valid recipient and a message of 1-2000 characters.": "有効な宛先と、1～2000文字のメッセージを入力してください。",
     "Please enter every colour as a 6-digit hex value such as #3399cc.": "色は#3399ccのように、6桁の16進数で入力してください。",
     "Please enter the new password twice.": "新しいパスワードを2回入力してください。",
     "Please enter your account information below. All fields except the country are required.": "以下にアカウント情報を入力してください。国以外の項目はすべて必須です。",

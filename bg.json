@@ -710,7 +710,7 @@
     "Please enter a time like 0:01:05.5": "Въведете време като 0:01:05.5",
     "Please enter a valid address on this site.": "Въведете валиден адрес в този сайт.",
     "Please enter a valid date (YYYY-MM-DD, not in the future).": "Въведи валидна дата (ГГГГ-ММ-ДД, не в бъдещето).",
-    "Please enter a valid recipient and a message of 1-500 characters.": "Моля, въведи валиден получател и съобщение от 1 до 500 знака.",
+    "Please enter a valid recipient and a message of 1-2000 characters.": "Моля, въведи валиден получател и съобщение от 1 до 2000 знака.",
     "Please enter every colour as a 6-digit hex value such as #3399cc.": "Моля, въведи всеки цвят като 6-цифрен hex код, например #3399cc.",
     "Please enter the new password twice.": "Моля, въведи новата парола два пъти.",
     "Please enter your account information below. All fields except the country are required.": "Въведи данните за акаунта си по-долу. Всички полета освен държавата са задължителни.",

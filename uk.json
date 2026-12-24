@@ -711,7 +711,7 @@
     "Please enter a time like 0:01:05.5": "Введіть час у форматі 0:01:05.5",
     "Please enter a valid address on this site.": "Введіть правильну адресу на цьому сайті.",
     "Please enter a valid date (YYYY-MM-DD, not in the future).": "Введіть правильну дату (РРРР-ММ-ДД, не в майбутньому).",
-    "Please enter a valid recipient and a message of 1-500 characters.": "Вкажіть дійсного одержувача та повідомлення завдовжки 1–500 символів.",
+    "Please enter a valid recipient and a message of 1-2000 characters.": "Вкажіть дійсного одержувача та повідомлення завдовжки 1–2000 символів.",
     "Please enter every colour as a 6-digit hex value such as #3399cc.": "Введіть кожен колір як шістнадцяткове значення з 6 цифр, наприклад #3399cc.",
     "Please enter the new password twice.": "Введіть новий пароль двічі.",
     "Please enter your account information below. All fields except the country are required.": "Введіть дані облікового запису. Усі поля, крім країни, обов’язкові.",
